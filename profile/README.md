@@ -3,3 +3,5 @@
 kt cloud 클라우드 인프라 과정에서 3차 실무 통합 프로젝트를 진행하는 팀입니다.
 
 프로젝트 소개는 준비 중입니다.
+
+- 🧭 [팀 허브 MCP 연결 안내](../docs/TEAM_HUB_MCP.md) — Discord·Notion·GitHub·Drive 읽기 전용 통합
